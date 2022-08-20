@@ -33,15 +33,22 @@ Known tricky sensitive topics include, but is not limited to:
 * Any letter in LGTBQIA+.
 * Same sex relationships and children. (Magic? Adoption? Fade to background?)
 * Traumatic experiences for NPC's.
-* Drugs.
 * Abuse, and in particular child abuse.
 * Slavery.
-* Brothels.
 * Physical and mental disabilities.
+* Any non-western culture.
 
 I need to do my homework before implementing such a feature. Talk to real-life people with similar issues. (No, on-line text discussions aren't a good replacement for those sensitive topics.)
 
-### 4. Consider priority
+### 4. Skip certain topics
+
+The following topics will be skipped:
+* Anything sex related. GM's are encouraged to fade to black.
+* Drugs.
+* Sexism.
+* Racism based on any real-life races. Racism may happen. For example: In OSE, goblins attack dwarves on sight.
+
+### 5. Consider priority
 
 I will probably get some backslash for this but removing traces of racism doesn't have the highest priority. This is a sandbox adventure generator. It is not a simulation mimicking reality.
 
