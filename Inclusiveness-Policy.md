@@ -1,4 +1,4 @@
-Wizards of the Coast uses the following disclaimer on all their old products:
+Wizards of the Coast uses the following disclaimer on all their old products on DriveThruRPG:
 
 > We recognize that some of the legacy content available on this website does not reflect the values of the Dungeon & Dragons franchise today. Some older content may reflect ethnic, racial and gender prejudice that were commonplace in American society at that time. These depictions were wrong then and are wrong today. This content is presented as it was originally created, because to do otherwise would be the same as claiming these prejudices never existed. Dungeons & Dragons teaches that diversity is a strength, and we strive to make our D&D products as welcoming and inclusive as possible. This part of our work will never end.
 
